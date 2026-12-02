@@ -26,15 +26,26 @@
 - Networking: IP addressing, subnets/CIDR, DNS, TCP vs UDP, HTTP/HTTPS, ports, firewalls, load balancers, NAT
 - Git: clone, commit, branch, merge, rebase, pull requests, resolving conflicts, `.gitignore`, GitHub workflow
 
-**Resources:**
+**My Resources**
+- Take this one [Course 1](https://www.youtube.com/watch?v=8f2Zsb89uoM&list=WL)
+- Take specific parts from [Course 2](https://www.youtube.com/watch?v=sWbUDq4S6Y8&list=WL)
+    - Chapter 8 Finding documentation
+    - Chapter 9 Processes
+    - Chapter 13 Text manipulation
+    - Chapter 14 Network operations
+- Learn *cron* and *systemd & journalctl* 
+
+**Other Resources**
 
 - Linux Journey (linuxjourney.com), free and beginner friendly
-- OverTheWire: Bandit wargame, practice Linux in a fun way
 - *The Linux Command Line* by William Shotts (free PDF)
 - Learn Git Branching (learngitbranching.js.org), interactive
 - Pro Git book (git-scm.com/book), free
 - Professor Messer's Network+ videos on YouTube for networking basics
-- roadmap.sh/devops to keep the big picture in view
+
+**Practice**
+- OverTheWire: Bandit wargame, practice Linux in a fun way
+- [Linux labs](https://academy.kube-ops.com/en/labs/tracks/linux-system-administration)
 
 **Project 1: Linux Web Server from Scratch**
 
@@ -42,7 +53,6 @@
 - Harden SSH (key-only login, disable root, change port optionally), set up UFW firewall
 - Install and configure Nginx, serve a static site
 - Write a script that backs up the site directory daily with cron
-- Push everything with a clear README to GitHub
 
 ---
 
