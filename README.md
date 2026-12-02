@@ -27,24 +27,27 @@
 - Git: clone, commit, branch, merge, rebase, pull requests, resolving conflicts, `.gitignore`, GitHub workflow
 
 **My Resources**
-- Take this one [Course 1](https://www.youtube.com/watch?v=8f2Zsb89uoM&list=WL)
-- Take specific parts from [Course 2](https://www.youtube.com/watch?v=sWbUDq4S6Y8&list=WL)
-    - Chapter 8 Finding documentation
-    - Chapter 9 Processes
-    - Chapter 13 Text manipulation
-    - Chapter 14 Network operations
-- Learn *cron* and *systemd & journalctl* 
+- Linux
+    - Take this one [Course 1](https://www.youtube.com/watch?v=8f2Zsb89uoM&list=WL)
+    - Take specific parts from [Course 2](https://www.youtube.com/watch?v=sWbUDq4S6Y8&list=WL)
+        - Chapter 8 Finding documentation
+        - Chapter 9 Processes
+        - Chapter 13 Text manipulation
+        - Chapter 14 Network operations
+    - Learn *cron* and *systemd & journalctl* 
+- Networking 
 
 **Other Resources**
-
-- Linux Journey (linuxjourney.com), free and beginner friendly
-- *The Linux Command Line* by William Shotts (free PDF)
-- [Linux System Administration Playlist](https://www.youtube.com/playlist?list=PLy1Fx2HfcmWBpD_PI4AQpjeDK5-5q6TG7)
-- [Another course](https://youtu.be/gojeTqXdBH0?si=MdVWN_Qh39bmAq5p)
-- Learn Git Branching (learngitbranching.js.org), interactive
-- Pro Git book (git-scm.com/book), free
-- Professor Messer's Network+ videos on YouTube for networking basics
-
+- Linux
+    - Linux Journey (linuxjourney.com), free and beginner friendly
+    - *The Linux Command Line* by William Shotts (free PDF)
+    - [Linux System Administration Playlist](https://www.youtube.com/playlist?list=PLy1Fx2HfcmWBpD_PI4AQpjeDK5-5q6TG7)
+    - [Another course](https://youtu.be/gojeTqXdBH0?si=MdVWN_Qh39bmAq5p)
+- Git
+    - Learn Git Branching (learngitbranching.js.org), interactive
+    - Pro Git book (git-scm.com/book), free
+- Network
+    - Professor Messer's Network+ videos on YouTube for networking basics
 
 **Practice**
 - OverTheWire: Bandit wargame, practice Linux in a fun way
