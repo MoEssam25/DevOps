@@ -39,9 +39,12 @@
 
 - Linux Journey (linuxjourney.com), free and beginner friendly
 - *The Linux Command Line* by William Shotts (free PDF)
+- [Linux System Administration Playlist](https://www.youtube.com/playlist?list=PLy1Fx2HfcmWBpD_PI4AQpjeDK5-5q6TG7)
+- [Another course](https://youtu.be/gojeTqXdBH0?si=MdVWN_Qh39bmAq5p)
 - Learn Git Branching (learngitbranching.js.org), interactive
 - Pro Git book (git-scm.com/book), free
 - Professor Messer's Network+ videos on YouTube for networking basics
+
 
 **Practice**
 - OverTheWire: Bandit wargame, practice Linux in a fun way
