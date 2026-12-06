@@ -53,11 +53,6 @@
 
 **Project 1: Linux Web Server from Scratch**
 
-- Create an Ubuntu VM (VirtualBox or a free-tier cloud VM)
-- Harden SSH (key-only login, disable root, change port optionally), set up UFW firewall
-- Install and configure Nginx, serve a static site
-- Write a script that backs up the site directory daily with cron
-
 ---
 
 ## Phase 2: Scripting — Bash and Python
