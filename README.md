@@ -33,7 +33,6 @@
         - Chapter 8 Finding documentation
         - Chapter 9 Processes
         - Chapter 13 Text manipulation
-        - Chapter 14 Network operations
     - Learn *cron* and *systemd & journalctl* 
 - Networking 
 
